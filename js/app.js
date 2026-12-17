@@ -1,4 +1,4 @@
-const API = "http://localhost:5000/api";
+const API = "https://fix-near-project.vercel.app/api";
 
 function notice(id, message, isError=false) {
   const el = document.getElementById(id);
